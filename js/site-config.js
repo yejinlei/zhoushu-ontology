@@ -18,14 +18,6 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "benji",
-      "本纪"
-    ],
-    [
-      "shu",
-      "书"
-    ],
-    [
       "juan",
       "卷"
     ]
