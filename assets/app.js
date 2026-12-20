@@ -11,7 +11,7 @@ const SHIJI_APP = (function () {
   const BODY_LABEL = { benji: '本纪', biao: '表', shu: '书', shijia: '世家', liezhuan: '列传' };
   const BODY_ORDER = ['benji', 'biao', 'shu', 'shijia', 'liezhuan'];
   const BODY_COLOR = {
-    benji: '#8b0000', biao: '#8b6914', shu: '#0f6b52',
+    benji: '#a33333', biao: '#7a6a4f', shu: '#0f6b52',
     shijia: '#1d4ed8', liezhuan: '#7c2d12'
   };
   const BOOK_LABEL = { sj: '史记', hs: '汉书', hhs: '后汉书', sgz: '三国志' };
@@ -175,7 +175,7 @@ const SHIJI_APP = (function () {
     el('main-content').innerHTML = `
       <section class="sj-block">
         <h2 class="ink-title">篇目 · 五体</h2>
-        <p class="sj-note">共 ${d.stats.totalChapters} 篇 · 当前显示 <b>${list.length}</b> 篇 · <a href="corpus.html" style="color:#8b0000;text-decoration:underline">前往语料库逐篇对读全文 →</a></p>
+        <p class="sj-note">共 ${d.stats.totalChapters} 篇 · 当前显示 <b>${list.length}</b> 篇 · <a href="corpus.html" style="color:#a33333;text-decoration:underline">前往语料库逐篇对读全文 →</a></p>
         <div class="subtabs" id="sj-tabs">${tabs}</div>
         <div class="ov-list">${cards}</div>
       </section>`;
@@ -389,7 +389,7 @@ const SHIJI_APP = (function () {
 
     overlay(`
       <div class="pc-card">
-        <div class="pc-head" style="background:#8b0000">
+        <div class="pc-head" style="background:#a33333">
           <div class="pc-title">${esc(f.name)}${f.style ? `<span class="pc-style">字 ${esc(f.style)}</span>` : ''}</div>
           <div class="pc-sub">${esc(f.id)} · ${esc(ROLE_LABEL[f.role] || f.role || '')}${f.title ? ' · ' + esc(f.title) : ''}</div>
         </div>
@@ -878,7 +878,7 @@ const SHIJI_APP = (function () {
         return '<button class="btn btn-sm" data-c="' + id + '">' + (dir === 'prev' ? '← ' + esc(m.title) : esc(m.title) + ' →') + '</button>';
       };
       const loc = (meta.no != null) ? '卷 ' + meta.no + ' / 130' : '附录·序例';
-      const kindColor = BODY_COLOR[meta.body] || '#8b6914';
+      const kindColor = BODY_COLOR[meta.body] || '#7a6a4f';
 
       host.innerHTML =
         '<div class="rd-head">'
@@ -1136,7 +1136,7 @@ const SHIJI_APP = (function () {
             return '<button class="ref-cat-item' + (c.id === refState.chapter ? ' active' : '') + '" data-c="' + c.id + '"><span class="rd-toc-no">' + c.volume + '</span>' + esc(c.title) + '</button>';
           }).join('') + '</div></div>';
     }).join('');
-    const app = '<div class="ref-cat-group"><div class="ref-cat-h" style="border-left-color:#8b6914">附录 · 序例'
+    const app = '<div class="ref-cat-group"><div class="ref-cat-h" style="border-left-color:#7a6a4f">附录 · 序例'
       + '<span class="ref-cat-meta">7 篇 · 仅三家注本收录</span></div><div class="ref-cat-list">'
       + SJZ_UNITS.map(function (u) {
           return '<button class="ref-cat-item' + (u[0] === refState.chapter ? ' active' : '') + '" data-c="' + u[0] + '"><span class="rd-toc-no">附</span>' + esc(u[1]) + '</button>';
@@ -1220,7 +1220,7 @@ const SHIJI_APP = (function () {
   }
   /* ========================= 关系图谱 · 力导向 ========================= */
   const GROUP_COLOR = {
-    emperor: '#8b0000', feudalLord: '#b45309', general: '#1d4ed8', literati: '#0f6b52',
+    emperor: '#a33333', feudalLord: '#b45309', general: '#1d4ed8', literati: '#0f6b52',
     diplomat: '#7c3aed', assassin: '#4b5563', knightErrant: '#0891b2', merchant: '#a16207',
     xunli: '#15803d', kuli: '#7c2d12', confucian: '#1e40af', physician: '#0ea5e9',
     diviner: '#6d28d9', flatterer: '#b91c1c', hegemon: '#c2410c', recluse: '#059669',
@@ -1309,8 +1309,8 @@ const SHIJI_APP = (function () {
       G.links.forEach(l => {
         const a = G.by.get(l.s), b = G.by.get(l.t);
         const on = hover && (l.s === hover.id || l.t === hover.id);
-        ctx2d.strokeStyle = on ? (l.kind === 'kin' ? '#8b0000' : '#1d4ed8')
-          : (l.kind === 'kin' ? 'rgba(139,69,19,.32)' : 'rgba(29,78,216,.22)');
+        ctx2d.strokeStyle = on ? (l.kind === 'kin' ? '#a33333' : '#1d4ed8')
+          : (l.kind === 'kin' ? 'rgba(163,51,51,.32)' : 'rgba(29,78,216,.22)');
         ctx2d.lineWidth = on ? 1.6 : 0.8;
         ctx2d.beginPath(); ctx2d.moveTo(a.x, a.y); ctx2d.lineTo(b.x, b.y); ctx2d.stroke();
       });
@@ -1324,7 +1324,7 @@ const SHIJI_APP = (function () {
         ctx2d.arc(n.x, n.y, r, 0, Math.PI * 2); ctx2d.fill();
         ctx2d.globalAlpha = 1;
         if (hover && (n === hover || (n.deg >= 4 && alpha < 0.06))) {
-          ctx2d.fillStyle = '#3a1c00';
+          ctx2d.fillStyle = '#2a1e0f';
           ctx2d.font = '12px system-ui,sans-serif';
           ctx2d.fillText(n.name, n.x + r + 3, n.y + 4);
         }
@@ -1356,7 +1356,7 @@ const SHIJI_APP = (function () {
   function renderSeries() {
     const S = SERIES;
     const slots = (S.keyPrefixes || []).map(k => `
-      <div class="card ${k.built ? '' : 'sj-dim-card'}" style="border-top:4px solid ${k.built ? '#8b0000' : '#c9b896'}">
+      <div class="card ${k.built ? '' : 'sj-dim-card'}" style="border-top:4px solid ${k.built ? '#a33333' : '#c9b48a'}">
         <h3>${esc(k.book)} <span class="sj-chip">${esc(k.prefix)}</span></h3>
         <p class="sj-dim">${esc(k.era)} · 第 ${k.order} 部 · ${k.chapters} 篇</p>
         <p>ID 前缀：${(k.slots || []).map(s => '<span class="sj-chip">' + esc(s) + '###</span>').join(' ')}</p>
@@ -1371,7 +1371,7 @@ const SHIJI_APP = (function () {
       ['世系', EV.lineages.length, EV.lineages.filter(l => l.sameAs).length]
     ].map(r => `<div class="stat-row">
         <span class="stat-label">${r[0]}</span>
-        <span class="stat-track"><span class="stat-bar" style="width:${Math.round(r[2] / r[1] * 100)}%;background:#8b0000"></span></span>
+        <span class="stat-track"><span class="stat-bar" style="width:${Math.round(r[2] / r[1] * 100)}%;background:#a33333"></span></span>
         <span class="stat-value">${r[2]} / ${r[1]}</span>
       </div>`).join('');
 
@@ -1447,7 +1447,7 @@ const SHIJI_APP = (function () {
       const cw = W / 2, rowH = (H / 2 - 20) / dist.length;
       const max = Math.max.apply(null, dist.map(d => d.count));
       const labelW = 64, padR = 48, barH = 18;
-      const colors = ['#8b0000', '#8b6914', '#0f6b52', '#1d4ed8', '#7c2d12', '#5b4636', '#4a4a4a', '#2f4f7a'];
+      const colors = ['#a33333', '#7a6a4f', '#0f6b52', '#1d4ed8', '#7c2d12', '#5b4636', '#4a4a4a', '#2f4f7a'];
       ctx.font = '13px serif';
       ctx.textBaseline = 'middle';
       dist.forEach(function (d, i) {
@@ -1458,7 +1458,7 @@ const SHIJI_APP = (function () {
         const x0 = labelW, w = (cw - labelW - padR) * d.count / max;
         ctx.fillStyle = colors[i % colors.length];
         ctx.fillRect(x0, y - barH / 2, w, barH);
-        ctx.fillStyle = '#8b0000';
+        ctx.fillStyle = '#a33333';
         ctx.textAlign = 'left';
         ctx.fillText(String(d.count), x0 + w + 6, y);
       });

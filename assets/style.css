@@ -10,7 +10,7 @@ body { min-height: 100vh; }
   border-bottom: 3px double var(--t-line-strong);
   padding: 0 24px;
   position: sticky; top: 0; z-index: 50;
-  box-shadow: 0 2px 8px rgba(139,69,19,0.12);
+  box-shadow: 0 2px 8px rgba(163,51,51,0.12);
 }
 .topnav-inner {
   max-width: 1400px; margin: 0 auto;
@@ -72,7 +72,7 @@ body { min-height: 100vh; }
   border: 1px solid var(--t-line); border-radius: 6px; background: var(--t-panel);
   padding: 18px; transition: all 0.15s; cursor: pointer;
 }
-.card:hover { border-color: var(--t-line-strong); box-shadow: 0 4px 12px rgba(139,69,19,0.15); transform: translateY(-2px); }
+.card:hover { border-color: var(--t-line-strong); box-shadow: 0 4px 12px rgba(163,51,51,0.15); transform: translateY(-2px); }
 .card h3 { color: var(--t-zhu); margin-bottom: 8px; font-size: 16px; }
 .card p { color: var(--t-ink-2); font-size: 13px; line-height: 1.7; }
 
@@ -493,7 +493,7 @@ pre {
   background: var(--t-panel); font-size: 13.5px; color: var(--t-heading); min-width: 240px;
   font-family: inherit;
 }
-.sj-input:focus { outline: none; border-color: var(--t-line-strong); box-shadow: 0 0 0 2px rgba(139,69,19,.12); }
+.sj-input:focus { outline: none; border-color: var(--t-line-strong); box-shadow: 0 0 0 2px rgba(163,51,51,.12); }
 .sj-count { font-size: 12.5px; color: var(--t-ink-3); }
 .sj-click { cursor: pointer; }
 .sj-click:hover { border-color: var(--t-gold); box-shadow: 0 2px 8px rgba(0,0,0,.06); }
@@ -846,7 +846,7 @@ blockquote.rd-zh { border-left: 3px solid var(--t-line); text-indent: 0; }
   border: 1px solid var(--t-line); border-radius: 5px; padding: 6px 10px; min-width: 320px;
 }
 .cq-input { min-width: 300px; }
-.cq-select:focus, .cq-input:focus { outline: none; border-color: var(--t-line-strong); box-shadow: 0 0 0 2px rgba(139,69,19,.12); }
+.cq-select:focus, .cq-input:focus { outline: none; border-color: var(--t-line-strong); box-shadow: 0 0 0 2px rgba(163,51,51,.12); }
 .cq-result { margin-top: 6px; }
 .cq-hint { font-size: 13px; color: var(--t-ink-3); margin: 4px 0; }
 
@@ -1018,7 +1018,7 @@ blockquote.rd-zh { border-left: 3px solid var(--t-line); text-indent: 0; }
 /* --- 正文：卷册纸面 --- */
 .reader-content {
   max-width: 940px; margin: 0 auto; padding: 34px 44px;
-  border-radius: 8px; box-shadow: 0 2px 10px rgba(139, 69, 19, .07);
+  border-radius: 8px; box-shadow: 0 2px 10px rgba(163, 51, 51, .07);
 }
 .ancient-text p { font-size: 16.5px; line-height: 2.15; margin-bottom: 1.05em; }
 .reader-content h2 { font-size: 23px; letter-spacing: .1em; }
@@ -1027,7 +1027,7 @@ blockquote.rd-zh { border-left: 3px solid var(--t-line); text-indent: 0; }
 .ref-parallel { gap: 18px; align-items: start; }
 .ref-pcol {
   padding: 16px 18px 18px; border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(139, 69, 19, .07);
+  box-shadow: 0 2px 8px rgba(163, 51, 51, .07);
 }
 .ref-pcol-src { border-left-width: 4px; }
 .ref-pcol-zh { border-left-width: 4px; }
@@ -1052,7 +1052,7 @@ blockquote.rd-zh { border-left: 3px solid var(--t-line); text-indent: 0; }
   align-items: center; padding: 8px 13px; font-size: 13.5px; border-radius: 8px; gap: 9px;
   transition: all .15s ease;
 }
-.ref-cat-item:hover { transform: translateY(-1px); color: var(--t-zhu); box-shadow: 0 2px 8px rgba(139, 69, 19, .1); }
+.ref-cat-item:hover { transform: translateY(-1px); color: var(--t-zhu); box-shadow: 0 2px 8px rgba(163, 51, 51, .1); }
 
 /* --- 检索命中行 · 提示 --- */
 .ref-search-row { border-radius: 8px; }

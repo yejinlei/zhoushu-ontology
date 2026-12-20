@@ -9,26 +9,26 @@
 /* ---------- 设计令牌（默认＝宣纸古籍，即本站现观感） ---------- */
 :root {
   --t-scheme: light;
-  --t-bg: #f7f3e9;
+  --t-bg: #f5efe0;
   --t-bg-img: radial-gradient(1200px 600px at 20% -10%, rgba(255, 255, 255, .6), transparent 62%),
               radial-gradient(900px 500px at 110% 110%, rgba(214, 224, 222, .45), transparent 62%);
   --t-panel: #fffdf5;
   --t-panel-solid: #fffdf5;
-  --t-panel-2: #f0e6d2;
-  --t-header: linear-gradient(135deg, #fffdf5 0%, #f5ead6 100%);
-  --t-line: #c9b896;
-  --t-line-strong: #8b4513;
-  --t-ink: #2b2b2b;
-  --t-ink-2: #5a3a1a;
-  --t-ink-3: #8b6914;
-  --t-heading: #3a1c00;
-  --t-zhu: #8b0000;
-  --t-zhu-deep: #6d0000;
-  --t-zhu-soft: #b8322a;
+  --t-panel-2: #faf4e4;
+  --t-header: linear-gradient(135deg, #fffdf5 0%, #fff8e8 100%);
+  --t-line: #c9b48a;
+  --t-line-strong: #a33333;
+  --t-ink: #3a2e1f;
+  --t-ink-2: #4a3f2c;
+  --t-ink-3: #7a6a4f;
+  --t-heading: #2a1e0f;
+  --t-zhu: #a33333;
+  --t-zhu-deep: #7a3030;
+  --t-zhu-soft: #c45a4e;
   --t-gold: #c9a35a;
   --t-gold-bright: #a87f3a;
   --t-on-accent: #fffdf5;
-  --t-shadow: 0 4px 12px rgba(139, 69, 19, .15);
+  --t-shadow: 0 4px 12px rgba(163, 51, 51, .15);
 }
 
 html[data-theme] { background: var(--t-bg); }
@@ -42,24 +42,24 @@ html[data-theme] body {
 /* ============================ 一、宣纸古籍（默认） ============================ */
 html[data-theme="paper"] {
   --t-scheme: light;
-  --t-bg: #f7f3e9;
+  --t-bg: #f5efe0;
   --t-panel: #fffdf5;
   --t-panel-solid: #fffdf5;
-  --t-panel-2: #f0e6d2;
-  --t-header: linear-gradient(135deg, #fffdf5 0%, #f5ead6 100%);
-  --t-line: #c9b896;
-  --t-line-strong: #8b4513;
-  --t-ink: #2b2b2b;
-  --t-ink-2: #5a3a1a;
-  --t-ink-3: #8b6914;
-  --t-heading: #3a1c00;
-  --t-zhu: #8b0000;
-  --t-zhu-deep: #6d0000;
-  --t-zhu-soft: #b8322a;
+  --t-panel-2: #faf4e4;
+  --t-header: linear-gradient(135deg, #fffdf5 0%, #fff8e8 100%);
+  --t-line: #c9b48a;
+  --t-line-strong: #a33333;
+  --t-ink: #3a2e1f;
+  --t-ink-2: #4a3f2c;
+  --t-ink-3: #7a6a4f;
+  --t-heading: #2a1e0f;
+  --t-zhu: #a33333;
+  --t-zhu-deep: #7a3030;
+  --t-zhu-soft: #c45a4e;
   --t-gold: #c9a35a;
   --t-gold-bright: #a87f3a;
   --t-on-accent: #fffdf5;
-  --t-shadow: 0 4px 12px rgba(139, 69, 19, .15);
+  --t-shadow: 0 4px 12px rgba(163, 51, 51, .15);
 }
 
 /* ============================ 二、水墨山水（素白淡墨） ============================ */
