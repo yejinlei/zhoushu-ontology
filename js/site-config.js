@@ -20,13 +20,18 @@ window.SITE = {
     [
       "juan",
       "卷"
+    ],
+    [
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 150 篇目录",
+  "catalogTitle": "共 8 卷 · 白话附编 142 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 142,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 150,
+  "totalChapters": 8,
   "totalVolumes": 50,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "兼叙西魏、北周，附记梁陈史事。",
